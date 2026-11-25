@@ -246,11 +246,10 @@ pw_building_pavilion_of_wonders = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = {
+			owner? = {
 				OR = {
-					has_ethic = ethic_fanatic_xenophile
-					has_ethic = ethic_fanatic_xenophobe
+					is_fanatic_xenophile = yes
+					is_fanatic_xenophobe = yes
 				}
 			}
 		}
@@ -696,8 +695,7 @@ pw_building_fair_of_worlds = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_xenophile }
+			owner? = { is_fanatic_xenophile = yes }
 		}
 		modifier = {
 			factor = 5
@@ -1199,8 +1197,7 @@ pw_building_museum_of_the_grotesque = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_xenophobe }
+			owner? = { is_fanatic_xenophobe = yes }
 		}
 		modifier = {
 			factor = 5
@@ -1508,8 +1505,7 @@ pw_building_holy_reliquary = {
 		}
 		modifier = {
 			factor = 3
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_spiritualist }
+			owner? = { is_fanatic_spiritualist = yes }
 		}
 		# modifier = {
 		# 	factor = value:pw_job_factor|JOB|priest|

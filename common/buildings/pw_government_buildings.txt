@@ -1150,8 +1150,7 @@ pw_building_forbidden_city = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_authoritarian }
+			owner? = { is_fanatic_authoritarian = yes }
 		}
 		modifier = {
 			factor = 2

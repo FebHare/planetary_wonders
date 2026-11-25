@@ -78,6 +78,8 @@ pw_mining_director = {
 			}
 		}
 	}
+
+	inline_script = jobs/pw/ruler_leader_background_weight_common
 }
 
 #Added by Helios Tower
@@ -161,6 +163,8 @@ pw_energy_director = {
 			}
 		}
 	}
+
+	inline_script = jobs/pw/ruler_leader_background_weight_common
 }
 
 #Added by Demetrius Cornucopia
@@ -284,6 +288,8 @@ pw_agriculture_director = {
 			}
 		}
 	}
+
+	inline_script = jobs/pw/ruler_leader_background_weight_common
 }
 
 #Added by Domed City
@@ -461,6 +467,8 @@ pw_big_brother = {
 			has_slavery_type = { type = slavery_indentured }
 		}
 	}
+
+	inline_script = jobs/pw/ruler_leader_background_weight_common
 }
 
 #Unused
@@ -606,6 +614,29 @@ pw_poly_artisan = {
 			is_domestic_servant = yes
 		}
 	}
+
+	# Same as artisan.
+	leader_background_class_weight = {
+		official = @leader_background_class_match
+		scientist = {
+			base = 0
+			modifier = {
+				add = @leader_background_class_match
+				artisan_is_artificer_trigger = yes
+			}
+		}
+	}
+
+	leader_background_ethic_weight = {
+		ethic_pacifist = @leader_background_ethic_match
+		ethic_materialist = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				artisan_is_artificer_trigger = yes
+			}
+		}
+	}
 }
 
 #Added by Fair of Worlds
@@ -673,6 +704,15 @@ pw_diversity_curator = {
 			has_ethic = ethic_xenophile
 		}
 	}
+
+	# Same as culture worker.
+	leader_background_class_weight = {
+		official = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophile = @leader_background_ethic_match
+	}
 }
 
 #Added by Museum of the Grotesque
@@ -735,6 +775,15 @@ pw_degeneracy_curator = {
 			factor = 0.1
 			can_take_servant_job = yes
 		}
+	}
+
+	# Same as culture worker.
+	leader_background_class_weight = {
+		official = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophobe = @leader_background_ethic_match
 	}
 }
 
@@ -808,6 +857,15 @@ pw_grand_archivist = {
 				is_shackled_robot = yes
 			}
 		}
+	}
+
+	# same as physicist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_materialist = @leader_background_ethic_match
 	}
 }
 
@@ -889,6 +947,8 @@ pw_master_archivist = {
 			}
 		}
 	}
+
+	inline_script = jobs/pw/ruler_leader_background_weight_common
 }
 
 #Added by archeology deposit
@@ -961,6 +1021,15 @@ pw_lunar_archivist = {
 				is_shackled_robot = yes
 			}
 		}
+	}
+
+	# same as physicist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_materialist = @leader_background_ethic_match
 	}
 }
 
@@ -1047,6 +1116,15 @@ pw_relic_keeper = {
 			}
 		}
 	}
+
+	# Same as culture worker.
+	leader_background_class_weight = {
+		official = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_spiritualist = @leader_background_ethic_match
+	}
 }
 
 #Added by Unhallowed Necropolis
@@ -1107,6 +1185,15 @@ pw_tomb_scholar = {
 			is_enslaved = yes
 			has_slavery_type = { type = slavery_indentured }
 		}
+	}
+
+	# same as physicist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_materialist = @leader_background_ethic_match
 	}
 }
 
@@ -1173,5 +1260,21 @@ pw_preserver = {
 			is_enslaved = yes
 			has_slavery_type = { type = slavery_indentured }
 		}
+	}
+
+	# same as biologist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophile = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				biologist_is_zookeeper_trigger = yes
+			}
+		}
+		ethic_materialist = @leader_background_ethic_match
 	}
 }

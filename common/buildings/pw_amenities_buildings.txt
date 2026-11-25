@@ -208,8 +208,7 @@ pw_building_transplanetary_logistics_network = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_egalitarian }
+			owner? = { is_fanatic_egalitarian = yes }
 		}
 		modifier = {
 			factor = value:pw_pop_factor
@@ -440,8 +439,7 @@ pw_building_transhabitat_logistics_network = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_egalitarian }
+			owner? = { is_fanatic_egalitarian = yes }
 		}
 		modifier = {
 			factor = value:pw_pop_factor
@@ -677,8 +675,7 @@ pw_building_festival_plaza = {
 		}
 		modifier = {
 			factor = 2
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_pacifist }
+			owner? = { is_fanatic_pacifist = yes }
 		}
 		modifier = {
 			factor = 2

@@ -61,6 +61,15 @@ pw_researcher_particle_supercollider = {
 	}
 
 	inline_script = "jobs/automodding_priority_research"
+
+	# same as physicist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_materialist = @leader_background_ethic_match
+	}
 }
 
 pw_researcher_domed_city = {
@@ -125,6 +134,22 @@ pw_researcher_domed_city = {
 	}
 
 	inline_script = "jobs/automodding_priority_research"
+
+	# same as biologist.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+	}
+
+	leader_background_ethic_weight = {
+		ethic_xenophile = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				biologist_is_zookeeper_trigger = yes
+			}
+		}
+		ethic_materialist = @leader_background_ethic_match
+	}
 }
 
 pw_researcher_abyssal_crater_test_site = {
@@ -190,4 +215,27 @@ pw_researcher_abyssal_crater_test_site = {
 	}
 
 	inline_script = "jobs/automodding_priority_research"
+
+	# same as engineer.
+	leader_background_class_weight = {
+		scientist = @leader_background_class_match
+		commander = {
+			base = 0
+			modifier = {
+				add = @leader_background_class_match
+				engineer_is_munitions_decommissioner_trigger = yes
+			}
+		}
+	}
+
+	leader_background_ethic_weight = {
+		ethic_materialist = @leader_background_ethic_match
+		ethic_militarist = {
+			base = 0
+			modifier = {
+				add = @leader_background_ethic_match
+				engineer_is_munitions_decommissioner_trigger = yes
+			}
+		}
+	}
 }

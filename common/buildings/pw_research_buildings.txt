@@ -2457,8 +2457,7 @@ pw_building_grand_archive = {
 		}
 		modifier = {
 			factor = 3
-			exists = owner
-			owner = { has_ethic = ethic_fanatic_materialist }
+			owner? = { is_fanatic_materialist = yes }
 		}
 		modifier = {
 			factor = 2

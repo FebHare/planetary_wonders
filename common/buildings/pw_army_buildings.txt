@@ -742,7 +742,7 @@ pw_building_martial_avenue = {
 		modifier = {
 			factor = 2
 			exists = owner
-			owner = { has_ethic = ethic_fanatic_militarist }
+			owner? = { is_fanatic_militarist = yes }
 		}
 		modifier = {
 			factor = owner.trigger:num_rivals

@@ -6428,9 +6428,9 @@ country_event = {
 			merg_is_fallen_empire = yes
 			is_at_war = no
 			OR = {
-				has_ethic = ethic_fanatic_spiritualist
-				has_ethic = ethic_fanatic_xenophile
-				has_ethic = ethic_fanatic_materialist
+				is_fanatic_spiritualist = yes
+				is_fanatic_xenophile = yes
+				is_fanatic_materialist = yes
 			}
 			has_communications = root
 			opinion = {
@@ -6446,9 +6446,9 @@ country_event = {
 				merg_is_fallen_empire = yes
 				is_at_war = no
 				OR = {
-					has_ethic = ethic_fanatic_spiritualist
-					has_ethic = ethic_fanatic_xenophile
-					has_ethic = ethic_fanatic_materialist
+					is_fanatic_spiritualist = yes
+					is_fanatic_xenophile = yes
+					is_fanatic_materialist = yes
 				}
 				NOT = { is_machine_empire = yes }
 				has_communications = root
