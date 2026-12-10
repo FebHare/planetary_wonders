@@ -329,6 +329,14 @@ pw_domed_city_test_subject = {
 		}
 	}
 
+	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_authoritarian_ideological_reach_add = @enforcer_ideological_reach
+	}
+
 	planet_modifier = {
 		planet_jobs_society_research_produces_mult = 0.025
 	}
@@ -404,6 +412,8 @@ pw_big_brother = {
 			energy = 5
 		}
 	}
+
+	inline_script = "jobs/enforcer_tag_modifiers"
 
 	planet_modifier = {
 		planet_stability_add = 10
@@ -676,6 +686,14 @@ pw_diversity_curator = {
 	}
 
 	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_xenophile_ideological_reach_add = @trader_ideological_reach
+	}
+
+	triggered_planet_modifier = {
 		planet_amenities_add = 160
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
 	}
@@ -751,6 +769,15 @@ pw_degeneracy_curator = {
 		}
 	}
 
+	# Note: "colony_(ethic)_ideological_reach_add" doesn't support xenophobe, at least on Stellaris 4.6.2.
+	# triggered_planet_modifier = {
+	# 	potential = {
+	# 		has_force_of_will_dlc = yes
+	# 		ideologies_enabled = yes
+	# 	}
+	# 	colony_xenophobe_ideological_reach_add = @enforcer_ideological_reach
+	# }
+
 	triggered_planet_modifier = {
 		planet_amenities_add = 160
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
@@ -824,6 +851,8 @@ pw_grand_archivist = {
 			consumer_goods = 4
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @specialist_job_weight
@@ -910,6 +939,8 @@ pw_master_archivist = {
 		}
 	}
 
+	inline_script = "jobs/research_tag_modifiers"
+
 	triggered_planet_modifier = {
 		planet_amenities_add = 80
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
@@ -988,6 +1019,8 @@ pw_lunar_archivist = {
 			consumer_goods = 2
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @specialist_job_weight
@@ -1070,6 +1103,8 @@ pw_relic_keeper = {
 			consumer_goods = 4
 		}
 	}
+
+	inline_script = "jobs/priest_modifiers"
 
 	planet_modifier = {
 		# planet_amenities_add = 200
@@ -1164,6 +1199,8 @@ pw_tomb_scholar = {
 			consumer_goods = 3
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @specialist_job_weight

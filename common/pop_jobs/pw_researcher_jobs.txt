@@ -34,6 +34,9 @@ pw_researcher_particle_supercollider = {
 		}
 	}
 
+	
+	inline_script = "jobs/research_tag_modifiers"
+
 	weight = {
 		weight = @specialist_job_weight
 		modifier = {
@@ -106,6 +109,8 @@ pw_researcher_domed_city = {
 			consumer_goods = 4
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @specialist_job_weight
@@ -187,6 +192,8 @@ pw_researcher_abyssal_crater_test_site = {
 			alloys = 2
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @specialist_job_weight

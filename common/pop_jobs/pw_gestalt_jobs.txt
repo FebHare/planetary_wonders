@@ -296,6 +296,14 @@ pw_domed_city_subject_drone = {
 		}
 	}
 
+	triggered_planet_modifier = {
+		potential = {
+			has_force_of_will_dlc = yes
+			ideologies_enabled = yes
+		}
+		colony_authoritarian_ideological_reach_add = @enforcer_ideological_reach
+	}
+
 	planet_modifier = {
 		planet_jobs_society_research_produces_mult = 0.025
 	}
@@ -421,6 +429,8 @@ pw_lunar_archivist_gestalt = {
 			minerals = 6
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @complex_drone_job_weight
@@ -603,6 +613,8 @@ pw_tomb_surveyor = {
 		}
 	}
 
+	inline_script = "jobs/research_tag_modifiers"
+
 	weight = {
 		weight = @complex_drone_job_weight
 		modifier = {
@@ -667,6 +679,8 @@ pw_preserver_drone = {
 		}
 	}
 
+	inline_script = "jobs/research_tag_modifiers"
+	
 	triggered_planet_modifier = {
 		potential = {
 			exists = owner

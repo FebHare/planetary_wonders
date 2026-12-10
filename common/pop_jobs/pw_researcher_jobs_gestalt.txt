@@ -118,6 +118,8 @@ pw_calculator_particle_supercollider = {
 		}
 	}
 
+	inline_script = "jobs/research_tag_modifiers"
+
 	weight = {
 		weight = @complex_drone_job_weight
 		modifier = {
@@ -201,6 +203,8 @@ pw_calculator_domed_city = {
 			minerals = 10
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @complex_drone_job_weight
@@ -289,6 +293,8 @@ pw_calculator_abyssal_crater_test_site = {
 			alloys = 1
 		}
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
 
 	weight = {
 		weight = @complex_drone_job_weight
